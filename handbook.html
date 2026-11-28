@@ -39,10 +39,10 @@
   <main id="content">
     <h1>OpenProninx Handbook</h1>
     <p>
-      This handbook describes <strong>FNU/OpenProninx Core 0.1.8-dev</strong>
+      This handbook describes <strong>FNU/OpenProninx Core 0.2.0-dev</strong>
       as implemented in the source tree (<code>inc/product.h</code>):
       architecture, build and run workflow, system-call ABI, kernel subsystems,
-      storage, networking, init and services, and the FNU userspace.
+      storage, networking, init and services, and the FNU userspace with FNUPKG (NEW!!!).
       Facts below follow the code; the older prose under <code>doc/</code> may lag behind.
     </p>
 
@@ -578,8 +578,17 @@ bmake clean        # remove obj/, .gdbinit, qemu.log, generated vectors.S
         <code>fnudate</code>, <code>fnuman</code> (man), ...</li>
       <li><strong>Libraries:</strong> libc (POSIX + more), libfnu (raw ABI +
         tables/resolve), libm, libcrypt, libutil, libssh crypto.</li>
+      <li><strong>PM:</strong>fnupkg (a.k.a fpkg)</li>
     </ul>
 
+    <h2 id="fnupkg">FNUPKG</h2>
+    Repo: https://foundry-repo.522368.xyz/
+    fnupkg update - update repos
+    fnupkg install [package] - install a package 
+    fnupkg remove - deinstall package
+
+    
+    
     <h2 id="tests">Tests and CI</h2>
     <ul>
       <li><code>tests/</code>: process, VM, FD, pipe, pthread/futex, event,
